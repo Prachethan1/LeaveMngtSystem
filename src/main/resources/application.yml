@@ -1,0 +1,11 @@
+spring:
+  application:
+    name: leavemanagement
+  datasource:
+    url: jdbc:postgresql://localhost:5432/leave_db
+    username: postgres
+    password: Prachethan@123
+  jpa:
+    hibernate:
+      ddl-auto: update
+    database-platform: org.hibernate.dialect.PostgreSQLDialect
