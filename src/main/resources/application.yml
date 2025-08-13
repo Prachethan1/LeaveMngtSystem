@@ -1,6 +1,4 @@
 spring:
-  application:
-    name: leavemanagement
   datasource:
     url: jdbc:postgresql://localhost:5432/leave_db
     username: postgres
@@ -8,4 +6,16 @@ spring:
   jpa:
     hibernate:
       ddl-auto: update
-    database-platform: org.hibernate.dialect.PostgreSQLDialect
+    properties:
+      hibernate:
+        dialect: org.hibernate.dialect.PostgreSQLDialect
+        format_sql: true
+
+app:
+  jwt:
+    secret: jwtSecretKey
+    expiration-ms: 86400000
+
+logging:
+  level:
+    org.springframework.security: DEBUG
